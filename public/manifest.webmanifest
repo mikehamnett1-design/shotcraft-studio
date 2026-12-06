@@ -1,0 +1,11 @@
+{
+  "name": "Shotcraft Studio",
+  "short_name": "Shotcraft",
+  "description": "A practical interactive field manual for shot theory, scene design, coverage, and transitions.",
+  "theme_color": "#070707",
+  "background_color": "#070707",
+  "display": "standalone",
+  "start_url": "./",
+  "scope": "./",
+  "icons": [{ "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

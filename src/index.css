@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 18% 4%; --foreground: 40 20% 93%;
+    --card: 220 20% 8%; --card-foreground: 40 20% 93%;
+    --popover: 220 20% 8%; --popover-foreground: 40 20% 93%;
+    --primary: 235 100% 50%; --primary-foreground: 0 0% 100%;
+    --secondary: 220 16% 13%; --secondary-foreground: 40 20% 93%;
+    --muted: 220 16% 13%; --muted-foreground: 220 8% 67%;
+    --accent: 220 16% 13%; --accent-foreground: 40 20% 93%;
+    --destructive: 8 85% 66%; --destructive-foreground: 0 0% 100%;
+    --border: 222 18% 22%; --input: 222 18% 22%; --ring: 235 100% 76%;
+    --radius: 0.35rem; --bg: #070707; --panel: #0c1220; --text: #ededed;
+    --accent: #91a0ff; --accent-fill: #002fff; --muted-text: #a5acb8;
+    --faint-text: #7e8794; --line: #283044; --soft-line: #1a2332;
+    --cream: #f6e6d9; --gold: #fbd535; --mint: #9eef80; --danger: #ff9d86;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; background: var(--bg); }
+body { margin: 0; min-width: 320px; min-height: 100dvh; background: var(--bg); color: var(--text); font-family: 'Manrope Variable', sans-serif; font-size: 16px; line-height: 1.6; overflow-x: hidden; }
+button, input { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+a { color: inherit; }
+::selection { color: #fff; background: var(--accent-fill); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+button:disabled { cursor: not-allowed; opacity: .5; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
