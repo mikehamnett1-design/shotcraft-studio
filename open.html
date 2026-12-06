@@ -17,7 +17,7 @@
       })
       .then(function (html) {
         var anchor = "addEventListener('resize',resize3D);init3D();renderLesson();renderShot();updateTime();";
-        var fixed = "addEventListener('resize',resize3D);Object.assign(window,{showView,selectLesson,toggleComplete,runDrill,resetScene,exportPlan,togglePlay,previewTransition,seek});init3D();renderLesson();renderShot();updateTime();";
+        var fixed = "addEventListener('resize',resize3D);Object.assign(window,{showView,selectLesson,toggleComplete,runDrill,resetScene,exportPlan,togglePlay,previewTransition,seek});renderLesson();renderShot();updateTime();try{init3D()}catch(e){document.getElementById('three').textContent='3D preview unavailable on this browser. All lessons and 2D controls remain available.'}";
         if (html.indexOf(anchor) === -1) throw new Error('Studio compatibility update failed');
         document.open();
         document.write(html.replace(anchor, fixed));
