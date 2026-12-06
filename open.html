@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#070707">
+  <title>Opening Shotcraft Studio…</title>
+  <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#070707;color:#f6e6d9;font:16px system-ui,sans-serif}p{letter-spacing:.08em}</style>
+</head>
+<body>
+  <p id="status">OPENING SHOTCRAFT STUDIO…</p>
+  <script>
+    fetch('./index.html', { cache: 'no-store' })
+      .then(function (response) {
+        if (!response.ok) throw new Error('Studio could not be loaded');
+        return response.text();
+      })
+      .then(function (html) {
+        var anchor = "addEventListener('resize',resize3D);init3D();renderLesson();renderShot();updateTime();";
+        var fixed = "addEventListener('resize',resize3D);Object.assign(window,{showView,selectLesson,toggleComplete,runDrill,resetScene,exportPlan,togglePlay,previewTransition,seek});init3D();renderLesson();renderShot();updateTime();";
+        if (html.indexOf(anchor) === -1) throw new Error('Studio compatibility update failed');
+        document.open();
+        document.write(html.replace(anchor, fixed));
+        document.close();
+      })
+      .catch(function () {
+        document.getElementById('status').textContent = 'Could not open the studio. Please refresh and try again.';
+      });
+  </script>
+</body>
+</html>
