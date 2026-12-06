@@ -1,0 +1,92 @@
+[
+  [
+    "Control point of view and subjectivity",
+    "Whose experience is the audience sharing?",
+    "Point of view is a pattern of access, not just a literal POV shot.",
+    "A scene becomes subjective when framing, eyelines, focus, sound, and editing consistently privilege one character’s knowledge and reaction. Literal POV shots can help, but an over-the-shoulder view, a near eyeline, or a reaction held longer than the speaker can create subjectivity without leaving objective camera language.",
+    [
+      "Choose whose knowledge and emotional state govern each beat.",
+      "Decide what the audience sees before, with, or after that character.",
+      "Use eyelines, focus, and reactions to sustain access.",
+      "Mark any viewpoint shift with a look, movement, revelation, or transition."
+    ],
+    "During the refusal, stay beside the recipient and keep the offerer just off their eyeline. The audience discovers the envelope’s meaning with the recipient instead of observing both friends equally.",
+    "Load the recipient’s close-up at 4.8 seconds. Compare Intimacy and Suspense and decide which character each approach lets you know best.",
+    4.8
+  ],
+  [
+    "Stage blocking and depth before coverage",
+    "How can bodies and space express the relationship?",
+    "Move the actors for story reasons before moving the camera for decoration.",
+    "Blocking determines who approaches, withdraws, turns away, occupies the foreground, or becomes separated from the group. These changing relationships can carry a scene with very few setups. Use position, scale, occlusion, and movement to make power and intention visible.",
+    [
+      "Give each character an objective that produces a physical choice.",
+      "Stage approach, withdrawal, obstruction, and revelation around the turn.",
+      "Use foreground, middle ground, and background to connect or separate characters.",
+      "Check that every setup can see the essential blocking and eyelines."
+    ],
+    "Let one friend push the envelope forward while the other moves behind a chair. A medium tracking shot preserves both actions; growing physical distance expresses refusal before a close-up confirms it.",
+    "Load a medium tracking shot at 2.4 seconds. Compare it with Static and decide whether the move preserves a changing relationship.",
+    2.4
+  ],
+  [
+    "Cover dialogue beyond shot/reverse-shot",
+    "What is the conversation doing beneath the words?",
+    "Cover shifts in intention and power, not alternating lines of dialogue.",
+    "Automatic alternation can flatten a scene. A two-shot preserves negotiation and body language; a single isolates resistance; an over-the-shoulder frame retains pressure from the other person; a reaction can reveal the real subject. Change the coverage pattern when tactics, intimacy, or control change.",
+    [
+      "Mark each tactic: invite, evade, pressure, concede, threaten, or withdraw.",
+      "Choose a master pattern, then depart from it for a specific turn.",
+      "Decide when the listener matters more than the speaker.",
+      "Revise coverage when the performance reveals a better scene."
+    ],
+    "Hold the offer in a balanced two-shot. During refusal, remain on the recipient’s single. Return to the two-shot only when the envelope changes the balance of power.",
+    "Load the refusal at 4.8 seconds. Hold the Close-up, then switch to Medium and compare how much of the relationship remains visible.",
+    4.8
+  ],
+  [
+    "Use reactions, inserts, and cutaways with purpose",
+    "What secondary image changes the meaning of the main action?",
+    "A cutaway should redirect thought, not merely provide an editing escape.",
+    "Reactions reveal consequence, inserts make story details legible, and cutaways create contrast, memory, parallel action, or ellipsis. They also provide editorial flexibility, but practical value does not replace dramatic purpose. The best secondary images change how the audience interprets the main action.",
+    [
+      "Identify the detail, witness, or consequence the audience needs next.",
+      "Make insert action, direction, scale, and lighting continuity readable.",
+      "Capture reactions before and after lines, not only during dialogue.",
+      "Test the sequence without the cutaway to confirm its contribution."
+    ],
+    "After refusal, insert the envelope stopping against an untouched cup, then cut to the recipient’s reaction. The object becomes a demand and the reaction supplies its emotional cost.",
+    "Load the envelope insert at 7.2 seconds. Compare High and Eye angles, then return to the recipient’s close-up and evaluate the information chain.",
+    7.2
+  ],
+  [
+    "Build action through geography and causality",
+    "Can the audience understand what causes what?",
+    "Action is clearest when geography, intention, and consequence survive fragmentation.",
+    "Fast action does not require uniformly fast cutting. Establish important spaces and routes, make each participant’s objective readable, and connect actions to results. New geography and complex movement need more time; familiar repeated actions can be compressed.",
+    [
+      "Define destination, threat, obstacle, and direction before choosing setups.",
+      "Show cause and effect together when their connection matters most.",
+      "Use wider views for new space and closer views for impact or decision.",
+      "Provide the reaction or orientation shot that makes action meaningful."
+    ],
+    "If the recipient leaves with the envelope, first show the door and distance to it. A wider tracking shot preserves the choice and route; the abandoned cup can then register the cost.",
+    "Load the Exit at 11.2 seconds as a Wide Track. Compare it with a Close-up for direction and consequence.",
+    11.2
+  ],
+  [
+    "Shoot for the edit without overshooting",
+    "What does the editor actually need to make the scene work?",
+    "Plan usable joins, clean handles, and meaningful options—not unlimited coverage.",
+    "A usable shot includes stable heads and tails, complete actions, consistent eyelines, and room for sound and performance to overlap. Editorial options should represent different interpretations or compression strategies, not nearly identical takes. Plan where the scene can enter late, leave early, or omit a beat while remaining intelligible.",
+    [
+      "Roll before essential action and hold after the final reaction.",
+      "Complete gestures, entrances, exits, and looks for matching action.",
+      "Record clean reactions, room tone, and useful wild sound.",
+      "Identify must-have joins and genuinely different pacing options."
+    ],
+    "For the decision close-up, hold after the look drops. That tail lets the next scene’s sound arrive early and gives the editor room for a cut, dissolve, or fade without clipping recognition.",
+    "Load the static decision close-up at 9.6 seconds. Play through the Exit and mark where you would hold or compress the final recognition.",
+    9.6
+  ]
+]
