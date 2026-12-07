@@ -10,15 +10,25 @@
 <body>
   <p id="status">OPENING SHOTCRAFT STUDIO…</p>
   <script>
-    fetch('./index.html', { cache: 'no-store' })
-      .then(function (response) {
-        if (!response.ok) throw new Error('Studio could not be loaded');
-        return response.text();
-      })
-      .then(function (html) {
+    function checked(response) {
+      if (!response.ok) throw new Error('Studio could not be loaded');
+      return response;
+    }
+    Promise.all([
+      fetch('./index.html', { cache: 'no-store' }).then(checked).then(function (r) { return r.text(); }),
+      fetch('./lessons.json', { cache: 'no-store' }).then(checked).then(function (r) { return r.json(); })
+    ])
+      .then(function (files) {
+        var html = files[0];
+        var additionalLessons = files[1];
         var anchor = "addEventListener('resize',resize3D);init3D();renderLesson();renderShot();updateTime();";
         var fixed = "addEventListener('resize',resize3D);Object.assign(window,{showView,selectLesson,toggleComplete,runDrill,resetScene,exportPlan,togglePlay,previewTransition,seek});renderLesson();renderShot();updateTime();try{init3D()}catch(e){document.getElementById('three').textContent='3D preview unavailable on this browser. All lessons and 2D controls remain available.'}";
-        if (html.indexOf(anchor) === -1) throw new Error('Studio compatibility update failed');
+        var drillAnchor = "if(lessonIndex===4)setup.movement='push';renderShot();";
+        var drillFixed = "if(lessonIndex===4)setup.movement='push';const advanced={9:{size:'close',angle:'eye',movement:'static',lens:85},10:{size:'medium',angle:'eye',movement:'track',lens:35},11:{size:'close',angle:'eye',movement:'static',lens:50},12:{size:'insert',angle:'high',movement:'push',lens:65},13:{size:'wide',angle:'eye',movement:'track',lens:28},14:{size:'close',angle:'eye',movement:'static',lens:65}}[lessonIndex];if(advanced)Object.assign(setup,advanced);renderShot();";
+        if (html.indexOf(anchor) === -1 || html.indexOf(drillAnchor) === -1) throw new Error('Studio compatibility update failed');
+        html = html.replace('const beats=', 'lessons.push(...' + JSON.stringify(additionalLessons) + ');const beats=');
+        html = html.replace('${completed.size}/9 complete', '${completed.size}/${lessons.length} complete');
+        html = html.replace(drillAnchor, drillFixed);
         document.open();
         document.write(html.replace(anchor, fixed));
         document.close();
