@@ -22,12 +22,14 @@
         var html = files[0];
         var additionalLessons = files[1];
         var anchor = "addEventListener('resize',resize3D);init3D();renderLesson();renderShot();updateTime();";
-        var fixed = "addEventListener('resize',resize3D);Object.assign(window,{showView,selectLesson,toggleComplete,runDrill,resetScene,exportPlan,togglePlay,previewTransition,seek});renderLesson();renderShot();updateTime();try{var probe=document.createElement('canvas'),gl=probe.getContext('webgl2')||probe.getContext('webgl');if(!gl)throw new Error('WebGL unavailable');init3D()}catch(e){document.getElementById('three').textContent='3D preview unavailable on this browser. All lessons and 2D controls remain available.'}";
+        var fixed = "addEventListener('resize',resize3D);Object.assign(window,{showView,selectLesson,nextLesson,toggleComplete,runDrill,resetScene,exportPlan,togglePlay,previewTransition,seek});renderLesson();renderShot();updateTime();try{var probe=document.createElement('canvas'),gl=probe.getContext('webgl2')||probe.getContext('webgl');if(!gl)throw new Error('WebGL unavailable');init3D()}catch(e){document.getElementById('three').textContent='3D preview unavailable on this browser. All lessons and 2D controls remain available.'}";
         var drillAnchor = "if(lessonIndex===4)setup.movement='push';renderShot();";
         var drillFixed = "if(lessonIndex===4)setup.movement='push';const advanced={9:{size:'close',angle:'eye',movement:'static',lens:85},10:{size:'medium',angle:'eye',movement:'track',lens:35},11:{size:'close',angle:'eye',movement:'static',lens:50},12:{size:'insert',angle:'high',movement:'push',lens:65},13:{size:'wide',angle:'eye',movement:'track',lens:28},14:{size:'close',angle:'eye',movement:'static',lens:65}}[lessonIndex];if(advanced)Object.assign(setup,advanced);renderShot();";
         if (html.indexOf(anchor) === -1 || html.indexOf(drillAnchor) === -1) throw new Error('Studio compatibility update failed');
         html = html.replace('const beats=', 'lessons.push(...' + JSON.stringify(additionalLessons) + ');const beats=');
         html = html.replace('${completed.size}/9 complete', '${completed.size}/${lessons.length} complete');
+        html = html.replace('function renderLesson(){', 'function nextLesson(){selectLesson((lessonIndex+1)%lessons.length)}function renderLesson(){');
+        html = html.replace('onclick="selectLesson((lessonIndex+1)%lessons.length)"', 'onclick="nextLesson()"');
         html = html.replace(drillAnchor, drillFixed);
         document.open();
         document.write(html.replace(anchor, fixed));
